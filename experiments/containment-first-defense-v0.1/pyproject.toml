@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "containment-first-defense"
+version = "0.1.0"
+description = "Containment-first multi-agent endpoint defense simulation"
+requires-python = ">=3.11"
+authors = [{name = "MI Lab research prototype"}]
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
