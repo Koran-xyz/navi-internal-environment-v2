@@ -1,0 +1,38 @@
+[
+  {
+    "event_id": "normal-browser",
+    "process_name": "browser.exe",
+    "process_signed": true,
+    "unknown_parent": false,
+    "outbound_connections": 8,
+    "suspicious_destination": false,
+    "login_failures": 0,
+    "impossible_travel": false,
+    "protected_files_changed": 0,
+    "rapid_file_changes": false
+  },
+  {
+    "event_id": "auth-warning",
+    "process_name": "office-app.exe",
+    "process_signed": true,
+    "unknown_parent": false,
+    "outbound_connections": 4,
+    "suspicious_destination": false,
+    "login_failures": 8,
+    "impossible_travel": true,
+    "protected_files_changed": 0,
+    "rapid_file_changes": false
+  },
+  {
+    "event_id": "simulated-intrusion",
+    "process_name": "unknown-test-process.exe",
+    "process_signed": false,
+    "unknown_parent": true,
+    "outbound_connections": 45,
+    "suspicious_destination": true,
+    "login_failures": 12,
+    "impossible_travel": true,
+    "protected_files_changed": 9,
+    "rapid_file_changes": true
+  }
+]
